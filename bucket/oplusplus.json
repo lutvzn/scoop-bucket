@@ -1,11 +1,11 @@
 {
-    "version": "0.6",
+    "version": "0.6.1",
     "description": "Lua 5.5, 5.1 and LuaJIT compatible interpreter with a JIT compiler",
     "homepage": "https://oplusplus.org",
     "license": "MIT",
     "architecture": {
-        "64bit": { "url": "https://github.com/lutvzn/oplusplus/releases/download/v0.6/opp-0.6-windows-x86_64.zip", "hash": "c7c252ad45abc156fa9107fcbb508a3f223002fd410dce0c8b5805942243830b", "extract_dir": "opp-0.6-windows-x86_64" },
-        "arm64": { "url": "https://github.com/lutvzn/oplusplus/releases/download/v0.6/opp-0.6-windows-arm64.zip", "hash": "ffc575d86fa164dd4df5ebdfb0d53abe8b528f33c8ec92af588bbc424436ab10", "extract_dir": "opp-0.6-windows-arm64" }
+        "64bit": { "url": "https://github.com/lutvzn/oplusplus/releases/download/v0.6.1/opp-0.6.1-windows-x86_64.zip", "hash": "5416f20f8ee7bb25a5da396869e03fb41ec1c71abd54b1fd28e370b7b5aab974", "extract_dir": "opp-0.6.1-windows-x86_64" },
+        "arm64": { "url": "https://github.com/lutvzn/oplusplus/releases/download/v0.6.1/opp-0.6.1-windows-arm64.zip", "hash": "03a28deb443b4c08e0b84796367a66767fdf5e4fc22342091c02f88870ae1e29", "extract_dir": "opp-0.6.1-windows-arm64" }
     },
     "bin": "opp.exe",
     "checkver": { "github": "https://github.com/lutvzn/oplusplus" },
